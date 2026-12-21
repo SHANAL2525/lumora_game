@@ -1,0 +1,23 @@
+{
+  "name": "lumora",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "LUMORA — Original third-person 3D adventure platformer prototype for A Plus TV Kids Zone",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "sync:web": "npm run build && node scripts/sync-to-web.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.14.0",
+    "three": "^0.174.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.174.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.2.6"
+  }
+}

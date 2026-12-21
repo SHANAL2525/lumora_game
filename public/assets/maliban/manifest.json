@@ -1,0 +1,74 @@
+{
+  "Maliban_Classique_Tin": {
+    "triangles": 1960,
+    "geometry_vertices": 1010,
+    "file_bytes": 1242448,
+    "embedded_textures": 2
+  },
+  "Maliban_Classique_Tin_LOD1": {
+    "triangles": 648,
+    "geometry_vertices": 338,
+    "file_bytes": 139036,
+    "embedded_textures": 2
+  },
+  "Maliban_Gift_Selection": {
+    "triangles": 190,
+    "geometry_vertices": 100,
+    "file_bytes": 1296164,
+    "embedded_textures": 3
+  },
+  "Maliban_Gift_Selection_LOD1": {
+    "triangles": 46,
+    "geometry_vertices": 28,
+    "file_bytes": 120256,
+    "embedded_textures": 3
+  },
+  "Maliban_Fresh_Milk": {
+    "triangles": 1114,
+    "geometry_vertices": 572,
+    "file_bytes": 140260,
+    "embedded_textures": 2
+  },
+  "Maliban_Fresh_Milk_LOD1": {
+    "triangles": 442,
+    "geometry_vertices": 236,
+    "file_bytes": 54864,
+    "embedded_textures": 2
+  },
+  "Maliban_Real_Chocolate_Cream": {
+    "triangles": 1036,
+    "geometry_vertices": 520,
+    "file_bytes": 1021668,
+    "embedded_textures": 2
+  },
+  "Maliban_Real_Chocolate_Cream_LOD1": {
+    "triangles": 164,
+    "geometry_vertices": 84,
+    "file_bytes": 73200,
+    "embedded_textures": 2
+  },
+  "Maliban_Gold_Marie": {
+    "triangles": 1036,
+    "geometry_vertices": 520,
+    "file_bytes": 326596,
+    "embedded_textures": 2
+  },
+  "Maliban_Gold_Marie_LOD1": {
+    "triangles": 164,
+    "geometry_vertices": 84,
+    "file_bytes": 73856,
+    "embedded_textures": 2
+  },
+  "Maliban_Delivery_Crate": {
+    "triangles": 1034,
+    "geometry_vertices": 564,
+    "file_bytes": 121512,
+    "embedded_textures": 1
+  },
+  "Maliban_Product_Display": {
+    "triangles": 594,
+    "geometry_vertices": 324,
+    "file_bytes": 83908,
+    "embedded_textures": 1
+  }
+}

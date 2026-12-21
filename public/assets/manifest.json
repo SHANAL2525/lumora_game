@@ -1,0 +1,132 @@
+{
+  "game": "LUMORA",
+  "version": "0.2.0",
+  "character": {
+    "id": "kiro",
+    "path": "assets/characters/Kiro.glb",
+    "bytes": 4619564,
+    "heightMeters": 0.973,
+    "runtimeScale": 1.26,
+    "facingAxis": "+Z",
+    "skeletonBones": 33,
+    "triangles": 15766,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Run",
+      "Jump",
+      "Fall",
+      "Land",
+      "FallFlat",
+      "InjuredIdle",
+      "Victory",
+      "Climb",
+      "FreehangClimb",
+      "RopeClimb",
+      "Fly",
+      "Slide",
+      "Interact",
+      "HitReaction",
+      "GetUp",
+      "HangIdle",
+      "CrouchIdle",
+      "CrouchWalk"
+    ]
+  },
+  "environment": {
+    "01_Island_Large": {
+      "visual": "assets/environment/assets/01_Island_Large.glb",
+      "collider": "assets/environment/colliders/01_Island_Large_COL.glb",
+      "walkableTopY": 1.9,
+      "size": [6.47, 2.122, 5.116],
+      "triangles": 399
+    },
+    "02_Island_Medium": {
+      "visual": "assets/environment/assets/02_Island_Medium.glb",
+      "collider": "assets/environment/colliders/02_Island_Medium_COL.glb",
+      "walkableTopY": 1.35,
+      "size": [3.923, 1.572, 3.426],
+      "triangles": 300
+    },
+    "03_Island_Small": {
+      "visual": "assets/environment/assets/03_Island_Small.glb",
+      "collider": "assets/environment/colliders/03_Island_Small_COL.glb",
+      "walkableTopY": 0.7,
+      "size": [1.937, 0.927, 1.611],
+      "triangles": 224
+    },
+    "04_Ramp": {
+      "visual": "assets/environment/assets/04_Ramp.glb",
+      "collider": "assets/environment/colliders/04_Ramp_COL.glb",
+      "lowEndY": 0.12,
+      "highEndY": 1.4,
+      "risesAlong": "-Z",
+      "size": [2.0, 1.432, 3.025],
+      "triangles": 53
+    },
+    "05_Cliff": {
+      "visual": "assets/environment/assets/05_Cliff.glb",
+      "collider": "assets/environment/colliders/05_Cliff_COL.glb",
+      "walkableTopY": 2.55,
+      "climbFacadeAxis": "+Z",
+      "size": [2.877, 2.686, 1.889],
+      "triangles": 202
+    },
+    "06_Tree_Amber": {
+      "visual": "assets/environment/assets/06_Tree_Amber.glb",
+      "collider": null,
+      "trunkCapsule": { "radius": 0.25, "halfHeight": 0.75, "centerY": 0.9 },
+      "instanced": true,
+      "billboardLod": true,
+      "size": [2.82, 3.439, 2.343],
+      "triangles": 644
+    },
+    "07_Bush": {
+      "visual": "assets/environment/assets/07_Bush.glb",
+      "collider": null,
+      "instanced": true,
+      "billboardLod": true,
+      "size": [1.475, 0.82, 1.08],
+      "triangles": 460
+    },
+    "08_Rope_Bridge": {
+      "visual": "assets/environment/assets/08_Rope_Bridge.glb",
+      "collider": "assets/environment/colliders/08_Rope_Bridge_COL.glb",
+      "deckEndTopY": 0.326,
+      "deckMidTopY": 0.12,
+      "spanAxis": "X",
+      "size": [3.971, 1.094, 1.39],
+      "triangles": 1928
+    },
+    "09_Coin": {
+      "visual": "assets/environment/assets/09_Coin.glb",
+      "collider": null,
+      "instanced": true,
+      "triggerRadius": 0.78,
+      "size": [0.64, 0.64, 0.157],
+      "triangles": 1160
+    },
+    "10_Exit_Portal": {
+      "visual": "assets/environment/assets/10_Exit_Portal.glb",
+      "collider": null,
+      "size": [2.25, 2.48, 0.965],
+      "triangles": 1224
+    }
+  },
+  "vegetationPack": {
+    "manifest": "assets/environment/vegetation/manifest.json",
+    "models": 20,
+    "treeBillboards": 5,
+    "trees": [
+      "Tree_Emerald",
+      "Tree_Blossom",
+      "Tree_Golden_Umbrella",
+      "Tree_Moonwillow",
+      "Tree_Cloudpine"
+    ],
+    "bushes": ["Bush_Emerald", "Bush_Berry", "Bush_Blossom"],
+    "flowers": ["Flower_Daisy", "Flower_Sunburst", "Flower_Lavender", "Flower_Azure"],
+    "mushrooms": ["Mushroom_Red", "Mushroom_Golden", "Mushroom_Amethyst", "Mushroom_Cluster"],
+    "plants": ["Plant_Fern", "Plant_Broadleaf", "Plant_Grass_Tuft", "Plant_Hanging_Vine"]
+  }
+}

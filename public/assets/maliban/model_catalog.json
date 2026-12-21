@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": "classique_tin",
+      "displayName": "Classique Tin",
+      "model": "GLB/Maliban_Classique_Tin.glb",
+      "lod": "LOD/Maliban_Classique_Tin_LOD1.glb"
+    },
+    {
+      "id": "gift_selection",
+      "displayName": "Gift Selection",
+      "model": "GLB/Maliban_Gift_Selection.glb",
+      "lod": "LOD/Maliban_Gift_Selection_LOD1.glb"
+    },
+    {
+      "id": "fresh_milk",
+      "displayName": "Fresh Milk",
+      "model": "GLB/Maliban_Fresh_Milk.glb",
+      "lod": "LOD/Maliban_Fresh_Milk_LOD1.glb"
+    },
+    {
+      "id": "real_chocolate_cream",
+      "displayName": "Real Chocolate Cream",
+      "model": "GLB/Maliban_Real_Chocolate_Cream.glb",
+      "lod": "LOD/Maliban_Real_Chocolate_Cream_LOD1.glb"
+    },
+    {
+      "id": "gold_marie",
+      "displayName": "Gold Marie",
+      "model": "GLB/Maliban_Gold_Marie.glb",
+      "lod": "LOD/Maliban_Gold_Marie_LOD1.glb"
+    }
+  ],
+  "props": [
+    {
+      "id": "delivery_crate",
+      "model": "Bonus/Maliban_Delivery_Crate.glb"
+    },
+    {
+      "id": "product_display",
+      "model": "Bonus/Maliban_Product_Display.glb"
+    }
+  ]
+}

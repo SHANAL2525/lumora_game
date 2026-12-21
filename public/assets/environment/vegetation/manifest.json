@@ -1,0 +1,342 @@
+[
+  {
+    "name": "Tree_Emerald",
+    "label": "Emerald tree",
+    "category": "tree",
+    "triangles": 888,
+    "bytes": 36236,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      2.236,
+      2.144,
+      3.26
+    ],
+    "anchor": "ground center",
+    "collision": "optional simple trunk capsule",
+    "wind": "height-based amplitude with base fixed",
+    "billboard": "billboards/Tree_Emerald.png",
+    "billboard_plane_width_m": 2.641,
+    "billboard_plane_height_m": 3.5213,
+    "billboard_center_z_m": 1.6198
+  },
+  {
+    "name": "Tree_Blossom",
+    "label": "Pink blossom tree",
+    "category": "tree",
+    "triangles": 1428,
+    "bytes": 56764,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      2.212,
+      2.175,
+      3.26
+    ],
+    "anchor": "ground center",
+    "collision": "optional simple trunk capsule",
+    "wind": "height-based amplitude with base fixed",
+    "billboard": "billboards/Tree_Blossom.png",
+    "billboard_plane_width_m": 2.641,
+    "billboard_plane_height_m": 3.5213,
+    "billboard_center_z_m": 1.6198
+  },
+  {
+    "name": "Tree_Golden_Umbrella",
+    "label": "Golden umbrella tree",
+    "category": "tree",
+    "triangles": 788,
+    "bytes": 33868,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      2.331,
+      2.259,
+      2.93
+    ],
+    "anchor": "ground center",
+    "collision": "optional simple trunk capsule",
+    "wind": "height-based amplitude with base fixed",
+    "billboard": "billboards/Tree_Golden_Umbrella.png",
+    "billboard_plane_width_m": 2.5179,
+    "billboard_plane_height_m": 3.3572,
+    "billboard_center_z_m": 1.4548
+  },
+  {
+    "name": "Tree_Moonwillow",
+    "label": "Moon willow",
+    "category": "tree",
+    "triangles": 1092,
+    "bytes": 44328,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      2.358,
+      2.239,
+      2.94
+    ],
+    "anchor": "ground center",
+    "collision": "optional simple trunk capsule",
+    "wind": "height-based amplitude with base fixed",
+    "billboard": "billboards/Tree_Moonwillow.png",
+    "billboard_plane_width_m": 2.5471,
+    "billboard_plane_height_m": 3.3961,
+    "billboard_center_z_m": 1.4598
+  },
+  {
+    "name": "Tree_Cloudpine",
+    "label": "Cloudpine",
+    "category": "tree",
+    "triangles": 636,
+    "bytes": 29056,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      1.82,
+      1.82,
+      3.25
+    ],
+    "anchor": "ground center",
+    "collision": "optional simple trunk capsule",
+    "wind": "height-based amplitude with base fixed",
+    "billboard": "billboards/Tree_Cloudpine.png",
+    "billboard_plane_width_m": 2.6329,
+    "billboard_plane_height_m": 3.5105,
+    "billboard_center_z_m": 1.6148
+  },
+  {
+    "name": "Bush_Emerald",
+    "label": "Emerald shrub",
+    "category": "bush",
+    "triangles": 360,
+    "bytes": 13428,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      1.345,
+      1.057,
+      0.828
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Bush_Berry",
+    "label": "Ruby berry shrub",
+    "category": "bush",
+    "triangles": 780,
+    "bytes": 29264,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      1.333,
+      1.092,
+      0.828
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Bush_Blossom",
+    "label": "Blossom shrub",
+    "category": "bush",
+    "triangles": 780,
+    "bytes": 29268,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      1.331,
+      1.09,
+      0.828
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Mushroom_Red",
+    "label": "Spotted mushroom",
+    "category": "mushroom",
+    "triangles": 462,
+    "bytes": 18828,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.86,
+      0.86,
+      0.709
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Mushroom_Golden",
+    "label": "Golden mushroom",
+    "category": "mushroom",
+    "triangles": 238,
+    "bytes": 10864,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.7,
+      0.7,
+      0.604
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Mushroom_Amethyst",
+    "label": "Amethyst mushroom",
+    "category": "mushroom",
+    "triangles": 462,
+    "bytes": 18836,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.76,
+      0.76,
+      0.718
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Mushroom_Cluster",
+    "label": "Forest mushroom cluster",
+    "category": "mushroom",
+    "triangles": 714,
+    "bytes": 30216,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.83,
+      0.56,
+      0.521
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Flower_Daisy",
+    "label": "White daisies",
+    "category": "flower",
+    "triangles": 1164,
+    "bytes": 40580,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.843,
+      0.629,
+      0.616
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Flower_Sunburst",
+    "label": "Sunburst flowers",
+    "category": "flower",
+    "triangles": 1290,
+    "bytes": 44580,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.86,
+      0.655,
+      0.616
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Flower_Lavender",
+    "label": "Lavender flowers",
+    "category": "flower",
+    "triangles": 912,
+    "bytes": 32588,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.842,
+      0.627,
+      0.616
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Flower_Azure",
+    "label": "Azure flowers",
+    "category": "flower",
+    "triangles": 912,
+    "bytes": 32584,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.818,
+      0.635,
+      0.616
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Plant_Fern",
+    "label": "Fern",
+    "category": "plant",
+    "triangles": 658,
+    "bytes": 41424,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      1.14,
+      1.169,
+      0.538
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Plant_Broadleaf",
+    "label": "Broadleaf plant",
+    "category": "plant",
+    "triangles": 32,
+    "bytes": 3680,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.72,
+      0.72,
+      0.715
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Plant_Grass_Tuft",
+    "label": "Grass tuft",
+    "category": "plant",
+    "triangles": 52,
+    "bytes": 5232,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.455,
+      0.313,
+      0.42
+    ],
+    "anchor": "ground center",
+    "collision": "none",
+    "wind": "height-based amplitude with base fixed"
+  },
+  {
+    "name": "Plant_Hanging_Vine",
+    "label": "Hanging vine",
+    "category": "plant",
+    "triangles": 408,
+    "bytes": 22228,
+    "draw_primitives": 1,
+    "dimensions_blender_m": [
+      0.84,
+      0.137,
+      1.545
+    ],
+    "anchor": "top center",
+    "collision": "none",
+    "wind": "anchor at top, bend lower portion"
+  }
+]
